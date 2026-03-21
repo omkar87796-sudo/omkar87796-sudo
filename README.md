@@ -1,5 +1,4 @@
 ## Hi there 👋# 💫 About Me:
-## Hi there 👋 I'm Omkar Pawar  
 
 💡 Data Scientist | AI / ML Engineer | NLP Developer  
 📍 Mumbai, India  
