@@ -1,6 +1,23 @@
 ## Hi there 👋# 💫 About Me:
-## 🚀 About Me<br><br>🔭 I’m currently working as  <br>Product Designer – Data & Operations Analytics  <br>at skylink Communication Systems Company (India)<br><br>- Building Machine Learning systems for predictive maintenance  <br>- Developing automation pipelines using Python  <br>- Creating Power BI dashboards for operational analytics  <br>- Working on AI + IoT integration projects  <br><br>👯 I’m looking to collaborate on  <br>- AI / Machine Learning Projects  <br>- NLP / Deep Learning / LLM Apps  <br>- Open Source Python Projects  <br>- Data Science & Analytics Projects  <br><br>🤝 I’m looking for help with  <br>- MLOps & Deployment  <br>- Scalable AI System Design  <br>- Advanced Deep Learning  <br>- Production ML pipelines  <br><br>🌱 I’m currently learning  <br>- Generative AI & RAG  <br>- Transformers & LLM  <br>- Backend Development (Flask / API / Node.js)  <br>- System Design for AI Apps  <br><br>💬 Ask me about  <br>- Python, SQL  <br>- Machine Learning & Deep Learning  <br>- NLP / LSTM / Transformers  <br>- Streamlit / Flask / API  <br>- Git / GitHub / Deployment  <br><br>⚡ Fun fact  <br>- I enjoy building real-world AI systems more than solving coding questions 🤖
+## Hi there 👋 I'm Omkar Pawar  
 
+💡 Data Scientist | AI / ML Engineer | NLP Developer  
+📍 Mumbai, India  
+🏢 Working at Skylink Communication  
+
+⚙️ What I do  
+- Build Machine Learning & Deep Learning systems  
+- Develop NLP / Transformer / RAG applications  
+- Work on Predictive Maintenance using AI + IoT  
+- Create real-world AI automation tools  
+- Deploy production-level AI applications  
+
+🧠 Experience  
+Product Designer – Data & Operations Analytics  
+Skylink Communication  
+
+⚡ Fun fact  
+I enjoy building real AI systems more than watching tutorials.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://linkedin.com/in/omkar-pawar-620302333/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omkar87796@gmail.com) 
