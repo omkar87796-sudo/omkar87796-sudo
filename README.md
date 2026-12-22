@@ -2,7 +2,7 @@
 
 💡 Data Scientist | AI / ML Engineer | NLP Developer  
 📍 Mumbai, India  
-🏢 Working at Skylink Communication  
+🏢 Working at coalece event  
 
 ⚙️ What I do  
 - Build Machine Learning & Deep Learning systems  
@@ -12,6 +12,8 @@
 - Deploy production-level AI applications  
 
 🧠 Experience  
+AI engineer at coalece event 
+
 Product Designer – Data & Operations Analytics  
 Skylink Communication  
 
