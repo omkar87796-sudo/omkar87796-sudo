@@ -12,6 +12,7 @@
 - Deploy production-level AI applications  
 
 🧠 Experience  
+
 AI engineer at coalece event 
 
 Product Designer – Data & Operations Analytics  
